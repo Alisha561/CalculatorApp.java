@@ -1,0 +1,15 @@
+Key Features
+Method Overloading (Addition): The Calculator class implements three distinct add methods to showcase polymorphism:
+
+Two integers (int add(int a, int b)).
+
+Two doubles (double add(double a, double b)).
+
+Three integers (int add(int a, int b, int c)).
+
+Robust Division: The divide method checks for a zero divisor and throws an appropriate exception.
+
+User-Friendly Interface: An interactive console menu facilitates easy operation selection.
+Since the user is a second-year student, I will craft a more educational and detailed README that explicitly highlights the OOP concepts demonstrated in the code, making it suitable for a student portfolio or class assignment submission.CalculatorAppA simple, console-based Java application that serves as a basic four-function calculator. This project is an excellent demonstration of core Object-Oriented Programming (OOP) principles in Java, specifically Method Overloading and Exception Handling.💡 Educational Focus: OOP ConceptsThis application is split into two classes to follow good design practices:ClassRoleConcept DemonstratedCalculatorContains the pure business logic and arithmetic methods.Method Overloading (Multiple add methods with different signatures). Robustness (Throwing ArithmeticException for division by zero).CalculatorAppContains the main method, handles user input, and manages the menu loop.Exception Handling (Using try-catch to gracefully handle the ArithmeticException from the Calculator class). Encapsulation (The Calculator object is an instance variable).🌟 Key FeaturesMethod Overloading (Addition): The Calculator class implements three distinct add methods to showcase polymorphism:Two integers (int add(int a, int b)).Two doubles (double add(double a, double b)).Three integers (int add(int a, int b, int c)).Robust Division: The divide method checks for a zero divisor and throws an appropriate exception.User-Friendly Interface: An interactive console menu facilitates easy operation selection.⚙️ Getting StartedFollow these steps to compile and run the application on your local machine.PrerequisitesJava Development Kit (JDK): Version 8 or newer.1. Compile the Source FileNavigate to the directory containing CalculatorApp.alisha.java in your terminal and compile the code:Bashjavac CalculatorApp.alisha.java
+2. Run the ApplicationExecute the compiled class file to start the calculator's main menu:Bashjava CalculatorApp
+🖥 Usage ExamplesDemonstrating Method Overloading (Addition)Select 1. Addition from the main menu.Choose option 3. Three integers.Input three numbers (e.g., 10 20 5).The output will be: Result: 35.Demonstrating Exception Handling (Division)Select 4. Division from the main menu.Enter the first integer (e.g., 10).Enter the second integer as 0.The application catches the error and prints: Cannot divide by zero..🤝 Contribution & LicenseThis project is intended as an educational demonstration. Feel free to fork the repository to experiment with adding new features, such as trigonometry functions or more advanced input validation.This project is licensed under the MIT License.
